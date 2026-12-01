@@ -1,25 +1,20 @@
 # Connect Four Basic
 
-A browser-based two-player Connect Four game built with HTML, CSS and vanilla JavaScript for CST 3519 coursework.
+A responsive, browser-based local two-player Connect Four game.
 
-## How to play
-Open `index.html` in a modern browser. Click a column header to drop an X or O into the lowest available slot. Players alternate turns and aim to connect four matching marks. Use Reset to clear the board.
+[Play on GitHub Pages](https://shahariarfahimdev.github.io/Connect-Four-Basic/) (requires Pages deployment).
 
-## Implementation
-- 7-column, 6-row board
-- DOM event handling and alternating player turns
-- Winning-combination lookup using `connect4-data.js`
-- CSS styling and reset control
+## Features
+- Classic 7 × 6 board with gravity-based moves
+- Horizontal, vertical and diagonal win detection
+- Winning-cell highlights, draw detection and full-column protection
+- Round reset and session scoreboard
+- Responsive interface and keyboard-accessible column controls
 
-## Files
-- `index.html` — browser entry point
-- `connect4.html` — original game page
-- `connect4.js` — game logic
-- `connect4-data.js` — winning combinations
-- `connect4.css` — styling
+## Run locally
+Open `index.html` in a modern browser. No dependencies or installation required.
 
-## Current limitations
-The original implementation does not guard against selecting a full column, explicitly detect draws, or reset the starting player. This repository preserves the coursework implementation.
+## Original coursework
+`connect4.html`, `connect4.js`, `connect4-data.js` and `connect4.css` preserve the original CST 3519 implementation. The enhanced standalone product is `index.html`.
 
-## Visibility
-Private coursework repository. Public hosting is not enabled.
+Built with HTML, CSS and vanilla JavaScript. Scores are held in memory for the current session.
